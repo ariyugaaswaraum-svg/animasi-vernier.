@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>Simulator Vernier Caliper</title>
+  <style>
+    html, body, #player { height: 100%; margin: 0; background: #222; }
+    #player { display: flex; align-items: center; justify-content: center; }
+    ruffle-player { width: 100%; max-width: 1024px; height: 768px; }
+  </style>
+</head>
+<body>
+  <div id="player"></div>
+  <script src="ruffle.js"></script>
+  <script>
+    window.RufflePlayer = window.RufflePlayer || {};
+    window.addEventListener("DOMContentLoaded", () => {
+      const ruffle = window.RufflePlayer.newest();
+      const player = ruffle.createPlayer();
+      document.getElementById("player").appendChild(player);
+      player.load("main.swf"); //
+    });
+  </script>
+</body>
+</html>
