@@ -11,6 +11,8 @@
 </head>
 <body>
   <div id="player"></div>
+
+  <!-- Panggil Ruffle -->
   <script src="ruffle.js"></script>
   <script>
     window.RufflePlayer = window.RufflePlayer || {};
@@ -18,7 +20,7 @@
       const ruffle = window.RufflePlayer.newest();
       const player = ruffle.createPlayer();
       document.getElementById("player").appendChild(player);
-      player.load("main.swf"); //
+      player.load("main.swf"); // pastikan nama SWF sesuai
     });
   </script>
 </body>
